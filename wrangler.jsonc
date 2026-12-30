@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "christopherdantonio",
+  "compatibility_date": "2026-10-23",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "site"
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "christopherdantonio.com", "custom_domain": true },
+    { "pattern": "www.christopherdantonio.com", "custom_domain": true }
+  ]
+}

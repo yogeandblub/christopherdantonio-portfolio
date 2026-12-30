@@ -1,0 +1,25 @@
+{
+  "_source": "Figma file Vm7WeCpBvmo1FydoxH688G (dream-website), exported 2026-10-29. Re-export on every sync; run `node tools/build-tokens.mjs` after.",
+  "breakpoints": { "Desktop": null, "Tablet": "(max-width: 767px)", "Mobile": "(max-width: 479px)" },
+  "collections": [
+    { "name": "Color", "modes": ["Desktop"], "unit": "", "vars": {
+      "ink": ["#000000"], "ink-muted": ["#6E6E6E"], "paper": ["#FFFFFF"], "accent-hover": ["#2EA2E6"],
+      "accent-ditto": ["#5D1451"], "placeholder": ["#EDEDED"], "ink-soft": ["#333333"], "ink-faint": ["#A3A3A3"],
+      "hairline": ["#DADADA"], "surface-muted": ["#F1F1F1"], "accent-robinhood": ["#CCFF00"], "accent-theia": ["#101426"] } },
+    { "name": "Spacing", "modes": ["Desktop"], "unit": "px", "vars": {
+      "space-5": [5], "space-10": [10], "space-20": [20], "space-40": [40], "space-80": [80] } },
+    { "name": "Layout", "modes": ["Desktop", "Tablet", "Mobile"], "unit": "px", "vars": {
+      "layout-margin": [10, 10, 5], "layout-gutter": [10, 10, 5], "layout-rail-width": [150, 150, 100],
+      "layout-info-width": [248, 248, 380], "layout-section-gap": [80, 80, 20], "layout-sticky-top": [34, 34, 50],
+      "layout-hairline": [0.5, 0.5, 0.5] } },
+    { "name": "Typography", "modes": ["Desktop"], "unit": "px", "vars": {
+      "font-size-display": [34], "line-height-display": [44.2], "font-size-display-hover": [40], "line-height-display-hover": [52],
+      "font-size-body": [27.2], "line-height-body": [35.36], "font-size-caption": [17.6], "line-height-caption": [22.88],
+      "font-size-micro": [11.2], "line-height-micro": [14.56] } },
+    { "name": "Type scale", "modes": ["Desktop", "Mobile"], "unit": "px", "vars": {
+      "type-hero-size": [52, 32], "type-hero-line": [45, 28], "type-heading-size": [32, 24], "type-heading-line": [32, 24],
+      "type-body-size": [16, 17], "type-body-line": [19.2, 20.4], "type-nav-size": [17, 16], "type-nav-line": [20.4, 19.2],
+      "type-label-size": [16, 16], "type-label-line": [19.2, 19.2], "type-crumb-size": [12, 12], "type-crumb-line": [14.4, 14.4],
+      "type-outro-size": [40, 24], "type-outro-line": [52, 28] } }
+  ]
+}

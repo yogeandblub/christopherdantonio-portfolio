@@ -1,0 +1,10 @@
+# Old Wix URLs -> sections of the new one-page site (Cloudflare Pages / Netlify format)
+/blank       /            302
+/blank-1     /#arena      301
+/blank-6     /#theia      301
+/blank-3     /#workshops 301
+/blank-4     /#art       301
+/chris/*     /            301
+/_files/ugd/43faf3_723f2e3663ce4e43a69053496e5e9813.pdf   /files/dantonio-resume-10-1-26.pdf   301
+/files/resume.pdf   /files/dantonio-resume-10-1-26.pdf   302
+/_files/ugd/43faf3_a13d9b9a9b2541a2819a869fea39f8c4.pdf   /files/claude-code-to-figma-mcp.pdf   301
